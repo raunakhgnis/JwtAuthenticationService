@@ -1,0 +1,6 @@
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\api-gateway\src\main\java\com\auth\gateway\ApiGatewayApplication.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\api-gateway\src\main\java\com\auth\gateway\config\JwtConfig.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\api-gateway\src\main\java\com\auth\gateway\config\SecurityConfig.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\api-gateway\src\main\java\com\auth\gateway\filter\JwtAuthenticationFilter.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\api-gateway\src\main\java\com\auth\gateway\filter\RequestLoggingFilter.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\api-gateway\src\main\java\com\auth\gateway\config\JwtValidator.java

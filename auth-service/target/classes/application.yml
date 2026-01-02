@@ -1,0 +1,31 @@
+server:
+  port: 8081
+#  ssl:
+#    enabled: true
+#    key-store: classpath:certs/auth-service.p12
+#    key-store-password: changeit
+#    key-store-type: PKCS12
+#    trust-store: classpath:certs/truststore.p12
+#    trust-store-password: changeit
+#    trust-store-type: PKCS12
+#    client-auth: need
+
+spring:
+  application:
+    name: auth-service
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${server.port}
+
+jwt:
+  expiration: 3600000  # 1 hour in milliseconds
+
+logging:
+  level:
+    com.auth.service: DEBUG
+    org.springframework.security: DEBUG

@@ -1,0 +1,8 @@
+com\auth\dashboard\config\SecurityConfig.class
+com\auth\dashboard\dto\DashboardResponse.class
+com\auth\dashboard\controller\FacultyDashboardController.class
+com\auth\dashboard\config\SecurityConfig$RoleConverter.class
+com\auth\dashboard\controller\StudentDashboardController.class
+com\auth\dashboard\controller\AdminDashboardController.class
+com\auth\dashboard\dto\DashboardResponse$DashboardResponseBuilder.class
+com\auth\dashboard\DashboardServiceApplication.class

@@ -1,0 +1,32 @@
+server:
+  port: 8082
+#  ssl:
+#    enabled: true
+#    key-store: classpath:certs/dashboard-service.p12
+#    key-store-password: changeit
+#    key-store-type: PKCS12
+#    trust-store: classpath:certs/truststore.p12
+#    trust-store-password: changeit
+#    trust-store-type: PKCS12
+#    client-auth: need
+
+spring:
+  application:
+    name: dashboard-service
+
+auth:
+  service:
+    public-key-url: http://localhost:8081/auth/public-key
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${server.port}
+
+logging:
+  level:
+    com.auth.dashboard: DEBUG
+    org.springframework.security: DEBUG

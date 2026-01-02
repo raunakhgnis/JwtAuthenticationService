@@ -1,0 +1,10 @@
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\AuthServiceApplication.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\config\JwtTokenProvider.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\dto\LoginRequest.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\model\User.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\service\AuthService.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\dto\LoginResponse.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\config\SecurityConfig.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\dto\ErrorResponse.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\controller\AuthController.java
+C:\Academics\ProjectFinal\loginWithJWTAuthentication\auth-service\src\main\java\com\auth\service\repository\UserRepository.java

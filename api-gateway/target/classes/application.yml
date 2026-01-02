@@ -1,0 +1,77 @@
+server:
+  port: 8080
+#  ssl:
+#    enabled: true
+#    key-store: classpath:certs/gateway.p12
+#    key-store-password: changeit
+#    key-store-type: PKCS12
+#    trust-store: classpath:certs/truststore.p12
+#    trust-store-password: changeit
+#    trust-store-type: PKCS12
+#    client-auth: want
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        # Auth Service Routes
+        - id: auth-service
+          uri: http://localhost:8081
+          predicates:
+            - Path=/auth/**
+          filters:
+            - RewritePath=/auth/(?<segment>.*), /auth/${segment}
+
+        # Dashboard Service - Admin Routes
+        - id: admin-dashboard
+          uri: http://localhost:8082
+          predicates:
+            - Path=/admin/**
+          filters:
+            - RewritePath=/admin/(?<segment>.*), /admin/${segment}
+
+        # Dashboard Service - Student Routes
+        - id: student-dashboard
+          uri: http://localhost:8082
+          predicates:
+            - Path=/student/**
+          filters:
+            - RewritePath=/student/(?<segment>.*), /student/${segment}
+
+        # Dashboard Service - Faculty Routes
+        - id: faculty-dashboard
+          uri: http://localhost:8082
+          predicates:
+            - Path=/faculty/**
+          filters:
+            - RewritePath=/faculty/(?<segment>.*), /faculty/${segment}
+
+#      httpclient:
+#        ssl:
+#          use-insecure-trust-manager: false
+#          key-store: classpath:certs/gateway.p12
+#          key-store-password: changeit
+#          key-store-type: PKCS12
+#          trust-store: classpath:certs/truststore.p12
+#          trust-store-password: changeit
+#          trust-store-type: PKCS12
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${server.port}
+
+auth:
+  service:
+    public-key-url: http://localhost:8081/auth/public-key
+
+logging:
+  level:
+    com.auth.gateway: DEBUG
+    org.springframework.cloud.gateway: DEBUG
+    org.springframework.security: DEBUG

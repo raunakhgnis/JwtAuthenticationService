@@ -1,0 +1,7 @@
+com\auth\gateway\filter\JwtAuthenticationFilter.class
+com\auth\gateway\filter\RequestLoggingFilter.class
+com\auth\gateway\config\JwtValidator.class
+com\auth\gateway\config\JwtConfig.class
+com\auth\gateway\ApiGatewayApplication.class
+com\auth\gateway\config\SecurityConfig$RoleConverter.class
+com\auth\gateway\config\SecurityConfig.class
